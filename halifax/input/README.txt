@@ -1,0 +1,1 @@
+CityJSON, CityJSONL and CityParquet input data

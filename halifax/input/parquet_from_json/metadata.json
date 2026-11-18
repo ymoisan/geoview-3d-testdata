@@ -1,0 +1,288 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://cityjson.github.io/stac-city3d/v0.2.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "parquet_from_json",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -63.6362923662189,
+          44.64843653154415
+        ],
+        [
+          -63.62345420474709,
+          44.64843653154415
+        ],
+        [
+          -63.62345420474709,
+          44.657527791529425
+        ],
+        [
+          -63.6362923662189,
+          44.657527791529425
+        ],
+        [
+          -63.6362923662189,
+          44.64843653154415
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -63.6362923662189,
+    44.64843653154415,
+    15.539900000000001,
+    -63.62345420474709,
+    44.657527791529425,
+    72.67318725585938
+  ],
+  "properties": {
+    "datetime": "2026-11-17T00:00:00Z",
+    "city3d:version": "2.0",
+    "city3d:city_objects": 1476,
+    "city3d:lods": [
+      "0.0",
+      "1.2",
+      "1.3",
+      "2.2"
+    ],
+    "city3d:co_types": [
+      "Building",
+      "BuildingPart"
+    ],
+    "city3d:attributes": [
+      {
+        "name": "_feature_id",
+        "type": "String"
+      },
+      {
+        "name": "acqtech",
+        "type": "Number"
+      },
+      {
+        "name": "acqtech_en",
+        "type": "String"
+      },
+      {
+        "name": "acqtech_fr",
+        "type": "String"
+      },
+      {
+        "name": "bldgarea",
+        "type": "Number"
+      },
+      {
+        "name": "comment",
+        "type": "String"
+      },
+      {
+        "name": "datemax",
+        "type": "String"
+      },
+      {
+        "name": "datemin",
+        "type": "String"
+      },
+      {
+        "name": "elevmax",
+        "type": "Number"
+      },
+      {
+        "name": "elevmin",
+        "type": "Number"
+      },
+      {
+        "name": "haccmax",
+        "type": "Number"
+      },
+      {
+        "name": "haccmin",
+        "type": "Number"
+      },
+      {
+        "name": "heightmax",
+        "type": "Number"
+      },
+      {
+        "name": "heightmin",
+        "type": "Number"
+      },
+      {
+        "name": "md_id",
+        "type": "String"
+      },
+      {
+        "name": "provider",
+        "type": "Number"
+      },
+      {
+        "name": "provideren",
+        "type": "String"
+      },
+      {
+        "name": "providerfr",
+        "type": "String"
+      },
+      {
+        "name": "qltylvl",
+        "type": "Number"
+      },
+      {
+        "name": "qltylvl_en",
+        "type": "String"
+      },
+      {
+        "name": "qltylvl_fr",
+        "type": "String"
+      },
+      {
+        "name": "rf_extrusion_mode",
+        "type": "String"
+      },
+      {
+        "name": "rf_force_lod11",
+        "type": "Boolean"
+      },
+      {
+        "name": "rf_h_ground",
+        "type": "Number"
+      },
+      {
+        "name": "rf_h_pc_98p",
+        "type": "Number"
+      },
+      {
+        "name": "rf_h_roof_50p",
+        "type": "Number"
+      },
+      {
+        "name": "rf_h_roof_70p",
+        "type": "Number"
+      },
+      {
+        "name": "rf_h_roof_max",
+        "type": "Number"
+      },
+      {
+        "name": "rf_h_roof_min",
+        "type": "Number"
+      },
+      {
+        "name": "rf_h_roof_ridge",
+        "type": "Number"
+      },
+      {
+        "name": "rf_has_underpass",
+        "type": "Boolean"
+      },
+      {
+        "name": "rf_is_glass_roof",
+        "type": "Boolean"
+      },
+      {
+        "name": "rf_nodata_frac",
+        "type": "Number"
+      },
+      {
+        "name": "rf_nodata_r",
+        "type": "Number"
+      },
+      {
+        "name": "rf_pc_select",
+        "type": "String"
+      },
+      {
+        "name": "rf_pc_source",
+        "type": "String"
+      },
+      {
+        "name": "rf_pc_year",
+        "type": "Number"
+      },
+      {
+        "name": "rf_pointcloud_unusable",
+        "type": "Boolean"
+      },
+      {
+        "name": "rf_pt_density",
+        "type": "Number"
+      },
+      {
+        "name": "rf_ridgelines",
+        "type": "Number"
+      },
+      {
+        "name": "rf_rmse_lod12",
+        "type": "Number"
+      },
+      {
+        "name": "rf_rmse_lod13",
+        "type": "Number"
+      },
+      {
+        "name": "rf_rmse_lod22",
+        "type": "Number"
+      },
+      {
+        "name": "rf_roof_planes",
+        "type": "Number"
+      },
+      {
+        "name": "rf_roof_type",
+        "type": "String"
+      },
+      {
+        "name": "rf_success",
+        "type": "Boolean"
+      },
+      {
+        "name": "rf_t_run",
+        "type": "Number"
+      },
+      {
+        "name": "rf_volume_lod12",
+        "type": "Number"
+      },
+      {
+        "name": "rf_volume_lod13",
+        "type": "Number"
+      },
+      {
+        "name": "rf_volume_lod22",
+        "type": "Number"
+      },
+      {
+        "name": "vaccmax",
+        "type": "Number"
+      },
+      {
+        "name": "vaccmin",
+        "type": "Number"
+      }
+    ],
+    "city3d:semantic_surfaces": true,
+    "city3d:textures": false,
+    "city3d:materials": false,
+    "cityparquet:version": "0.1.0-draft",
+    "proj:code": "EPSG:2961"
+  },
+  "links": [],
+  "assets": {
+    "building.parquet": {
+      "href": "./building.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data",
+        "cityparquet-objects"
+      ],
+      "file:size": 1423723,
+      "file:checksum": "1220d29e9dfcb4edd672fa845b130b539f71df40ec7aa47887c4c7ff8d85cf8d8b4e"
+    }
+  }
+}
