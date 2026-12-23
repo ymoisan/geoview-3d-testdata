@@ -6,7 +6,7 @@
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json"
   ],
-  "id": "parquet_compound_crs",
+  "id": "outpkg",
   "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -270,166 +270,19 @@
     "city3d:textures": false,
     "city3d:materials": false,
     "cityparquet:version": "0.1.0-draft",
-    "proj:code": null,
-    "proj:projjson": {
-      "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
-      "type": "CompoundCRS",
-      "name": "NAD83(CSRS) / UTM zone 20N + CGVD2013(CGG2013) height",
-      "components": [
-        {
-          "type": "ProjectedCRS",
-          "name": "NAD83(CSRS) / UTM zone 20N",
-          "base_crs": {
-            "type": "GeographicCRS",
-            "name": "NAD83(CSRS)",
-            "datum": {
-              "type": "GeodeticReferenceFrame",
-              "name": "NAD83 Canadian Spatial Reference System",
-              "ellipsoid": {
-                "name": "GRS 1980",
-                "semi_major_axis": 6378137,
-                "inverse_flattening": 298.257222101
-              }
-            },
-            "coordinate_system": {
-              "subtype": "ellipsoidal",
-              "axis": [
-                {
-                  "name": "Geodetic latitude",
-                  "abbreviation": "Lat",
-                  "direction": "north",
-                  "unit": "degree"
-                },
-                {
-                  "name": "Geodetic longitude",
-                  "abbreviation": "Lon",
-                  "direction": "east",
-                  "unit": "degree"
-                }
-              ]
-            },
-            "id": {
-              "authority": "EPSG",
-              "code": 4617
-            },
-            "remarks": "Includes all versions of NAD83(CSRS) from v2 [CSRS98] onwards without specific identification. As such it has an accuracy of approximately 1m. Note: this CRS includes longitudes which are POSITIVE EAST."
-          },
-          "conversion": {
-            "name": "UTM zone 20N",
-            "method": {
-              "name": "Transverse Mercator",
-              "id": {
-                "authority": "EPSG",
-                "code": 9807
-              }
-            },
-            "parameters": [
-              {
-                "name": "Latitude of natural origin",
-                "value": 0,
-                "unit": "degree",
-                "id": {
-                  "authority": "EPSG",
-                  "code": 8801
-                }
-              },
-              {
-                "name": "Longitude of natural origin",
-                "value": -63,
-                "unit": "degree",
-                "id": {
-                  "authority": "EPSG",
-                  "code": 8802
-                }
-              },
-              {
-                "name": "Scale factor at natural origin",
-                "value": 0.9996,
-                "unit": "unity",
-                "id": {
-                  "authority": "EPSG",
-                  "code": 8805
-                }
-              },
-              {
-                "name": "False easting",
-                "value": 500000,
-                "unit": "metre",
-                "id": {
-                  "authority": "EPSG",
-                  "code": 8806
-                }
-              },
-              {
-                "name": "False northing",
-                "value": 0,
-                "unit": "metre",
-                "id": {
-                  "authority": "EPSG",
-                  "code": 8807
-                }
-              }
-            ]
-          },
-          "coordinate_system": {
-            "subtype": "Cartesian",
-            "axis": [
-              {
-                "name": "Easting",
-                "abbreviation": "E",
-                "direction": "east",
-                "unit": "metre"
-              },
-              {
-                "name": "Northing",
-                "abbreviation": "N",
-                "direction": "north",
-                "unit": "metre"
-              }
-            ]
-          },
-          "id": {
-            "authority": "EPSG",
-            "code": 2961
-          }
-        },
-        {
-          "type": "VerticalCRS",
-          "name": "CGVD2013(CGG2013) height",
-          "datum": {
-            "type": "VerticalReferenceFrame",
-            "name": "Canadian Geodetic Vertical Datum of 2013 (CGG2013)"
-          },
-          "coordinate_system": {
-            "subtype": "vertical",
-            "axis": [
-              {
-                "name": "Gravity-related height",
-                "abbreviation": "H",
-                "direction": "up",
-                "unit": "metre"
-              }
-            ]
-          },
-          "id": {
-            "authority": "EPSG",
-            "code": 6647
-          }
-        }
-      ]
-    }
+    "proj:code": "EPSG:6663"
   },
   "links": [],
   "assets": {
-    "building_compound_2961_6647.parquet": {
-      "href": "./building_compound_2961_6647.parquet",
+    "building.parquet": {
+      "href": "./building.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data",
         "cityparquet-objects"
       ],
-      "file:size": 1485334,
-      "file:checksum": "1220a25302cc7c1ddaab7de67d3da26c6d962e138c01404500b494d59d3a3b18d360"
+      "file:size": 1425407,
+      "file:checksum": "1220783d576b416c97683ad6c8d0541021921f49fadd5936e84b6ee7531b16d1d605"
     }
   }
 }
